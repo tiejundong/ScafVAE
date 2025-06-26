@@ -93,7 +93,16 @@ We provide a pipeline for training the ScafVAE based on user's data in `ScafVAE/
 Released under the MIT license.
 
 ## Citation <a name="citation"></a>
-Under Review
+```
+@Article{D4SC08736D,
+author ="Dong, Tiejun and You, Linlin and Chen, Calvin Yu-Chian",
+title  ="Multi-objective drug design with a scaffold-aware variational autoencoder",
+journal  ="Chem. Sci.",
+year  ="2025",
+pages  ="-",
+publisher  ="The Royal Society of Chemistry",
+doi  ="10.1039/D4SC08736D",}
+```
 
 
 
